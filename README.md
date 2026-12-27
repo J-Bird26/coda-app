@@ -6,14 +6,15 @@ It has sobriety counters, a daily program checklist, a place to write about the 
 
 <p>
 <img src="images/today.png" width="240" alt="The Today screen, with a slogan, an affirmation and the daily program">
+<img src="images/steps.png" width="240" alt="The Steps, each with space to write about it">
 <img src="images/nightly-review.png" width="240" alt="The nightly review questions">
 <img src="images/add-a-book.png" width="240" alt="The Add a book screen">
 </p>
 
 ## Download
 
-- **Windows PC:** [Codependency-Daily-Setup-0.7.0.exe](../../releases/download/v0.7.0/Codependency-Daily-Setup-0.7.0.exe) (117 MB)
-- **Android phone:** [Codependency-Daily-0.7.0.apk](../../releases/download/v0.7.0/Codependency-Daily-0.7.0.apk) (4 MB)
+- **Windows PC:** [Codependency-Daily-Setup-0.7.1.exe](../../releases/download/v0.7.1/Codependency-Daily-Setup-0.7.1.exe) (117 MB)
+- **Android phone:** [Codependency-Daily-0.7.1.apk](../../releases/download/v0.7.1/Codependency-Daily-0.7.1.apk) (4 MB)
 
 You don't need a GitHub account. There is no iPhone or Mac version.
 
@@ -22,14 +23,14 @@ Codependency Daily isn't on an app store, so your PC or phone will ask whether y
 ## Install on a Windows PC
 
 1. Click the Windows download above. If your browser says the file isn't commonly downloaded, choose **Keep**.
-2. Open **Codependency-Daily-Setup-0.7.0.exe** from your Downloads folder.
+2. Open **Codependency-Daily-Setup-0.7.1.exe** from your Downloads folder.
 3. If a blue box says "Windows protected your PC", click **More info**, then **Run anyway**.
 4. Follow the installer. Codependency Daily appears in the Start menu.
 
 ## Install on an Android phone
 
 1. Open this page on your phone and tap the Android download above. If the browser warns about the file, tap **Download anyway**.
-2. Tap the finished download, or find **Codependency-Daily-0.7.0.apk** in the **Files** app under **Downloads**.
+2. Tap the finished download, or find **Codependency-Daily-0.7.1.apk** in the **Files** app under **Downloads**.
 3. If the phone says it can't install apps from this source, tap **Settings**, turn on **Allow from this source**, and go back.
 4. Tap **Install**. If Play Protect warns about an unknown app, tap **More details**, then **Install anyway**.
 
@@ -49,9 +50,11 @@ Good to know:
 - Scanned books, where each page is a picture, won't work, because there's no text inside for Codependency Daily to read. Copy-protected e-books such as Kindle books won't work either.
 - A book stays on the device where you added it. Add it on your PC and your phone separately.
 
-## Reading the Steps, Traditions and Promises
+## The Steps, Traditions and Tools
 
-Codependency Daily gives each Step and Tradition a short theme and a place to write. The official wording belongs to Co-Dependents Anonymous, so the app has buttons that open it on [coda.org](https://coda.org/meeting-materials/).
+The Steps and Traditions in the app are adapted from the text in *Alcoholics Anonymous*, Second Edition (1955), which is in the public domain in the United States. Some words are changed for codependency. This isn't the official wording of A.A. or CoDA, and neither has approved or endorsed it. The Tools descriptions were written for this app.
+
+Buttons in the app open CoDA's own Steps, Traditions and Promises on [coda.org](https://coda.org/meeting-materials/).
 
 ## Talk with an AI (optional)
 
