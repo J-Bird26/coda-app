@@ -1,0 +1,9 @@
+# Installers go on the Releases page. Signing keys and books never go here.
+*.exe
+*.apk
+*.zip
+*.jks
+*.keystore
+keystore.properties
+*.pdf
+books.js
