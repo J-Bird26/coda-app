@@ -12,8 +12,8 @@ It has sobriety counters, a daily program checklist, a place to write about the 
 
 ## Download
 
-- **Windows PC:** [Coda-Setup-0.6.1.exe](../../releases/download/v0.6.1/Coda-Setup-0.6.1.exe) (117 MB)
-- **Android phone:** [Coda-0.6.1.apk](../../releases/download/v0.6.1/Coda-0.6.1.apk) (4 MB)
+- **Windows PC:** [Coda-Setup-0.6.1.exe](https://github.com/J-Bird26/coda-app/releases/download/v0.6.1/Coda-Setup-0.6.1.exe) (117 MB)
+- **Android phone:** [Coda-0.6.1.apk](https://github.com/J-Bird26/coda-app/releases/download/v0.6.1/Coda-0.6.1.apk) (4 MB)
 
 You don't need a GitHub account. There is no iPhone or Mac version.
 
@@ -77,7 +77,7 @@ What you write is stored on your own devices. It leaves them only if you turn on
 
 ## Updates
 
-New versions appear on the [Releases](../../releases) page. Install the new one over the old one, and your entries stay.
+New versions appear on the [Releases](https://github.com/J-Bird26/coda-app/releases) page. Install the new one over the old one, and your entries stay.
 
 ## Please note
 
